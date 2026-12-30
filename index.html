@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Your Name</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#project">Project</a>
+      <button id="theme" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Hello, I’m Your Name</h1>
+      <p>I am learning DevOps: I build, deploy and monitor web applications.</p>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I work with Linux, AWS and containers, and I enjoy automating repeated tasks.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>AWS EC2</li><li>Linux</li><li>Nginx</li><li>Docker</li>
+        <li>Git</li><li>Prometheus</li><li>Grafana</li>
+      </ul>
+    </section>
+
+    <section id="project">
+      <h2>Project</h2>
+      <p>This site runs in a Docker container on AWS EC2 and its server is monitored with Prometheus and Grafana.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Your Name</footer>
+  <script src="script.js"></script>
+</body>
+</html>
